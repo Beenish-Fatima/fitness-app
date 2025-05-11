@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "scheme": "acme",
+    "plugins": [
+      "expo-router"
+    ],
+    "name": "Fitness-Meal-Planner-App",
+    "slug": "Fitness-Meal-Planner-App"
+  }
+}
