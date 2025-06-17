@@ -1,10 +1,27 @@
 {
   "expo": {
     "scheme": "acme",
+    "main": "node_modules/expo-router/entry",
     "plugins": [
       "expo-router"
     ],
     "name": "Fitness-Meal-Planner-App",
-    "slug": "Fitness-Meal-Planner-App"
+    "slug": "Fitness-Meal-Planner-App",
+    "android": {
+      "permissions": [
+        "ACTIVITY_RECOGNITION",
+        "ACTIVITY_RECOGNITION"
+      ],
+      "package": "com.anonymous.FitnessMealPlannerApp"
+    },
+    "ios": {
+      "bundleIdentifier": "com.anonymous.FitnessMealPlannerApp"
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "cc091451-e208-4027-bc3b-50a06594fe68"
+      }
+    }
   }
 }
